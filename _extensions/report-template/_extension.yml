@@ -20,7 +20,7 @@ contributes:
       biblatexoptions:
         - backref=true
         - backend=biber
-        - style=authoryear
+        - style=numeric
         - natbib=true
       bibliography: refs.bib
       template-partials:
