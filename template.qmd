@@ -17,6 +17,7 @@ date: last-modified
 
 ```{python}
 #| echo: false
+# Keep it here for: np (numpy), pd (pandas), plt (pyplot), ufloat (by uncertainties)
 {{< include "preimport.py" >}}
 ```
 
