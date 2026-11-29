@@ -16,6 +16,7 @@ dependencies = [
     "pandas>=3.1.0",
     "pyyaml>=6.0.3",
     "scipy>=1.18.1",
+    "uncertainties>=3.2.3",
 ]
 
 [project.scripts]
